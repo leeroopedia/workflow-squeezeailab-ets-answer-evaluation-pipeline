@@ -1,0 +1,47 @@
+[
+    {
+        "id": 0,
+        "question": "What is the value of $2 + 3 \\times 4$?",
+        "model_answer": [
+            {
+                "text": "We need to follow order of operations. First multiply: $3 \\times 4 = 12$. Then add: $2 + 12 = 14$. The answer is: 14 \u043a\u0438",
+                "step_scores": [0.95, 0.98, 0.99]
+            },
+            {
+                "text": "Adding first: $2 + 3 = 5$. Then $5 \\times 4 = 20$. The answer is: 20 \u043a\u0438",
+                "step_scores": [0.70, 0.45]
+            },
+            {
+                "text": "Using PEMDAS: $3 \\times 4 = 12$, so $2 + 12 = 14$. The answer is: 14 \u043a\u0438",
+                "step_scores": [0.92, 0.97]
+            }
+        ],
+        "ground_truth_answer": "14"
+    },
+    {
+        "id": 1,
+        "question": "Simplify $\\frac{6}{8}$.",
+        "model_answer": [
+            {
+                "text": "We divide numerator and denominator by their GCD, which is 2: $\\frac{6}{8} = \\frac{3}{4}$. The answer is: \\frac{3}{4} \u043a\u0438",
+                "step_scores": [0.99, 0.99]
+            },
+            {
+                "text": "The fraction $\\frac{6}{8}$ simplifies to $0.75$. The answer is: 0.75 \u043a\u0438",
+                "step_scores": [0.85, 0.80]
+            }
+        ],
+        "ground_truth_answer": "\\frac{3}{4}"
+    },
+    {
+        "id": 2,
+        "question": "What is $\\sqrt{144}$?",
+        "model_answer": [
+            {
+                "text": "We need to find a number that when multiplied by itself gives 144. Since $12 \\times 12 = 144$, the answer is $12$. The answer is: 12 \u043a\u0438",
+                "step_scores": [0.97, 0.99]
+            }
+        ],
+        "ground_truth_answer": "12"
+    }
+]

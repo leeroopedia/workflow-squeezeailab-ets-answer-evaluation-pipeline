@@ -1,0 +1,28 @@
+# Default evaluation configuration for ETS Answer Evaluation Pipeline
+#
+# Modify these settings or create new config files for different experiments.
+
+# Evaluation strategy: "best_of_n" or "majority_vote"
+strategy: "majority_vote"
+
+# Score aggregation function: "last", "mean", "prod", "min"
+# Controls how per-step PRM scores are combined into a single trajectory score.
+agg_func: "last"
+
+# Model type determines answer extraction format.
+# Options: "llemma", "mistral", "gsm", "metamath"
+model_type: "llemma"
+
+# Majority vote settings (only used when strategy is "majority_vote")
+majority_vote:
+  # Whether to weight votes by aggregated step scores
+  weighted: true
+  # Aggregation function for vote weights: "last", "mean", "prod", "min"
+  weight_agg: "last"
+
+# Input/output paths
+paths:
+  # Path to the answers.json from ETS tree search
+  input: "results/answers.json"
+  # Optional output path for accuracy results
+  output: "results/accuracy.txt"
